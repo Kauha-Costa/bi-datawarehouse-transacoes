@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+venv/
+
+# Mac
+.DS_Store
+
+# Arquivos grandes (se quiser evitar subir dados brutos)
+data/*.csv
